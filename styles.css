@@ -1,0 +1,136 @@
+/* Reset básico */
+* {
+  margin: 0; padding: 0; box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Orbitron', sans-serif;
+  background: black;
+  color: #00ffea;
+  overflow-x: hidden;
+}
+
+/* Fundo com imagens neon cidade */
+#background {
+  position: fixed;
+  top:0; left:0; width: 100vw; height: 100vh;
+  z-index: -1;
+  background-size: cover;
+  background-position: center;
+  filter: brightness(0.6);
+  transition: background-image 1.5s ease-in-out;
+}
+
+/* Container principal */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  text-align: center;
+  user-select: none;
+}
+
+/* Logo cyberpunk */
+.logo {
+  font-size: 3.5rem;
+  letter-spacing: 0.3rem;
+  color: #ff00ff;
+  text-shadow:
+    0 0 5px #ff00ff,
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff,
+    0 0 40px #ff00ff;
+  margin-bottom: 2rem;
+  animation: glowPulse 3s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {
+    text-shadow:
+      0 0 5px #ff00ff,
+      0 0 10px #ff00ff,
+      0 0 20px #ff00ff,
+      0 0 40px #ff00ff;
+  }
+  to {
+    text-shadow:
+      0 0 10px #ff33ff,
+      0 0 20px #ff33ff,
+      0 0 30px #ff33ff,
+      0 0 50px #ff33ff;
+  }
+}
+
+/* Títulos futuristas */
+h1, h2 {
+  color: #00ffea;
+  text-shadow:
+    0 0 10px #00fff7,
+    0 0 20px #00fff7,
+    0 0 30px #00fff7;
+  margin-bottom: 1rem;
+}
+
+/* Parágrafo suave */
+p {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #a0f9f5;
+  margin-bottom: 2rem;
+}
+
+/* Botão cyberpunk */
+.btn {
+  background: transparent;
+  border: 2px solid #ff00ff;
+  color: #ff00ff;
+  padding: 0.8rem 2rem;
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s ease;
+  box-shadow:
+    0 0 10px #ff00ff,
+    0 0 20px #ff00ff;
+}
+
+.btn:hover {
+  background: #ff00ff;
+  color: black;
+  box-shadow:
+    0 0 20px #ff33ff,
+    0 0 30px #ff33ff;
+}
+
+/* Grupo de botões lado a lado */
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Animação futurista nos elementos */
+.fade-in {
+  animation: fadeInUp 1.2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+}
+
+/* Rodapé */
+footer a:hover {
+  text-decoration: underline;
+  color: #ff33ff;
+  transition: color 0.3s ease;
+}
